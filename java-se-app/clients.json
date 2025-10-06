@@ -1,0 +1,27 @@
+[
+	{
+		"firstName": "Ines",
+		"lastName": "Guérin",
+		"clientNumber": 1
+	},
+	{
+		"firstName": "Lou",
+		"lastName": "Girard",
+		"clientNumber": 2
+	},
+	{
+		"firstName": "Noa",
+		"lastName": "Lacroix",
+		"clientNumber": 3
+	},
+	{
+		"firstName": "Léo",
+		"lastName": "Duval",
+		"clientNumber": 4
+	},
+	{
+		"firstName": "Sarah",
+		"lastName": "Marchal",
+		"clientNumber": 5
+	}
+]

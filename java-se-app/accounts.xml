@@ -1,0 +1,102 @@
+<accounts>
+	<account _type="current">
+		<label>Ines Guérin's Current Account</label>
+		<balance>0.0</balance>
+		<accountNumber>1</accountNumber>
+		<client>
+			<firstName>Ines</firstName>
+			<lastName>Guérin</lastName>
+			<clientNumber>1</clientNumber>
+		</client>
+	</account>
+	<account _type="savings">
+		<label>Ines Guérin's Savings Account</label>
+		<balance>0.0</balance>
+		<accountNumber>2</accountNumber>
+		<client>
+			<firstName>Ines</firstName>
+			<lastName>Guérin</lastName>
+			<clientNumber>1</clientNumber>
+		</client>
+	</account>
+	<account _type="current">
+		<label>Lou Girard's Current Account</label>
+		<balance>0.0</balance>
+		<accountNumber>3</accountNumber>
+		<client>
+			<firstName>Lou</firstName>
+			<lastName>Girard</lastName>
+			<clientNumber>2</clientNumber>
+		</client>
+	</account>
+	<account _type="savings">
+		<label>Lou Girard's Savings Account</label>
+		<balance>0.0</balance>
+		<accountNumber>4</accountNumber>
+		<client>
+			<firstName>Lou</firstName>
+			<lastName>Girard</lastName>
+			<clientNumber>2</clientNumber>
+		</client>
+	</account>
+	<account _type="current">
+		<label>Noa Lacroix's Current Account</label>
+		<balance>0.0</balance>
+		<accountNumber>5</accountNumber>
+		<client>
+			<firstName>Noa</firstName>
+			<lastName>Lacroix</lastName>
+			<clientNumber>3</clientNumber>
+		</client>
+	</account>
+	<account _type="savings">
+		<label>Noa Lacroix's Savings Account</label>
+		<balance>0.0</balance>
+		<accountNumber>6</accountNumber>
+		<client>
+			<firstName>Noa</firstName>
+			<lastName>Lacroix</lastName>
+			<clientNumber>3</clientNumber>
+		</client>
+	</account>
+	<account _type="current">
+		<label>Léo Duval's Current Account</label>
+		<balance>0.0</balance>
+		<accountNumber>7</accountNumber>
+		<client>
+			<firstName>Léo</firstName>
+			<lastName>Duval</lastName>
+			<clientNumber>4</clientNumber>
+		</client>
+	</account>
+	<account _type="savings">
+		<label>Léo Duval's Savings Account</label>
+		<balance>0.0</balance>
+		<accountNumber>8</accountNumber>
+		<client>
+			<firstName>Léo</firstName>
+			<lastName>Duval</lastName>
+			<clientNumber>4</clientNumber>
+		</client>
+	</account>
+	<account _type="current">
+		<label>Sarah Marchal's Current Account</label>
+		<balance>0.0</balance>
+		<accountNumber>9</accountNumber>
+		<client>
+			<firstName>Sarah</firstName>
+			<lastName>Marchal</lastName>
+			<clientNumber>5</clientNumber>
+		</client>
+	</account>
+	<account _type="savings">
+		<label>Sarah Marchal's Savings Account</label>
+		<balance>0.0</balance>
+		<accountNumber>10</accountNumber>
+		<client>
+			<firstName>Sarah</firstName>
+			<lastName>Marchal</lastName>
+			<clientNumber>5</clientNumber>
+		</client>
+	</account>
+</accounts>
